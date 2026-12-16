@@ -118,7 +118,7 @@ The **Playwright suites** live under `e2e/`.
 | `e2e/top-rated` | `/movies/top_rated` shows 20 cards per page and expected titles |
 | `e2e/my-favorite` | `/movies/favorite` empty state and search box |
 | `e2e/genres` | Sidebar genre links navigate to `/movies/genre/:id` |
-| `e2e/chatbot-search` | Chatbot UI, sending a message, send-button state |
+| `e2e/chatbot-search` | Chatbot page title and URL, heading, input and send-button visibility, funny-fact button when shown |
 | `e2e/integration` | Shared navigation across the four main pages |
 
 See [E2E-TESTING.md](./E2E-TESTING.md) for commands and troubleshooting.
